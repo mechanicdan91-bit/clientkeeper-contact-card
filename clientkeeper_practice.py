@@ -1,11 +1,11 @@
 
-first_name = "  alice  "
-last_name = "  johnson  "
-email = "  ALICE@EXAMPLE.COM  "
-company = "  acme corp  "
-status = "  lead  "
-note = "  met at networking event. interested in a follow-up call.  "
-next_action = "  send follow-up email  "
+first_name = input("Enter client's first name: ")
+last_name = input("Enter client's last name: ")
+email = input("Enter client's email address: ")
+company = input("Enter client's company: ")
+status = input("Enter client's status (e.g., Lead, Prospect, Customer): ")
+note = input("Enter any notes about the client: ")
+next_action = input("Enter the next action to take with the client: ")
 
 clean_first_name = first_name.strip().title()
 clean_last_name = last_name.strip().title()
@@ -19,7 +19,7 @@ full_name = clean_first_name + " " + clean_last_name
 
 print("ClientKeeper")
 print("=" * 20)
-print("Contact Card")
+print("Client Card")
 print("-" * 20)
 print("Name: " + full_name)
 print("Email: " + clean_email)
